@@ -1,6 +1,6 @@
 import { useMemo } from 'react';
 import { Container, Theme } from './settings/types';
-import HabitTrackerLanding from './components/generated/HabitTrackerLanding';
+import CareerPath from './components/generated/CareerPath';
 
 let theme: Theme = 'light';
 // only use 'centered' container for standalone components, never for full page apps or websites.
@@ -19,7 +19,7 @@ function App() {
 
   const generatedComponent = useMemo(() => {
     // CareerBox MVP Landing Page - Ikigai profiling + skills guidance + expert access
-    return <HabitTrackerLanding />;
+    return <CareerPath />;
   }, []);
 
   if (container === 'centered') {
