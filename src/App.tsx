@@ -18,7 +18,7 @@ function App() {
   setTheme(theme);
 
   const generatedComponent = useMemo(() => {
-    // THIS IS WHERE THE TOP LEVEL GENRATED COMPONENT WILL BE RETURNED!
+    // CareerBox MVP Landing Page - Ikigai profiling + skills guidance + expert access
     return <HabitTrackerLanding />;
   }, []);
 
